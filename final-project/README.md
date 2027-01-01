@@ -66,8 +66,8 @@ Lists the single dependency for this project: pygame 2.6.1
 The project includes a few asset folders:
 - `bgm/` - Background music
 - `img/bg/` - Background image
-- `img/Cthulhu/` - Enemy sprite animations
-- `img/Howard/` - Player sprite animations
+- `img/cthulhu/` - Enemy sprite animations
+- `img/howard/` - Player sprite animations
 - `img/ui/` - UI elements
 - `sfx/` - Sound effects
 
