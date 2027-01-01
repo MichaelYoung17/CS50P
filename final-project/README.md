@@ -1,4 +1,4 @@
-<img width="1536" height="1024" alt="the_dunwich_bummer_title_screen" src="https://github.com/user-attachments/assets/15a4eac4-37c1-4e1f-9a7c-1a95a0d3431f" />
+<img width="1536" height="1024" alt="the_dunwich_bummer_title_screen" src="https://github.com/user-attachments/assets/15a4eac4-37c1-4e1f-9a7c-1a95a0d3431f"/>
 
 #### Video Demo: <https://youtu.be/Rwdcr8VfrCU>
 
